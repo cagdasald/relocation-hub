@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fırsat paneli</title>
+<meta name="description" content="Yurt dışı iş ve vize takip paneli">
+<link rel="stylesheet" href="/style.css?v=__V__">
+<script type="module" src="/app.js?v=__V__"></script>
+</head>
+<body>
+
+<!-- Sign-in and sign-up -->
+<div id="login" class="login" hidden>
+  <form id="f-login">
+    <h1>Fırsat paneli</h1>
+    <p class="sm" id="login-sub">Hesabınla giriş yap.</p>
+    <label id="l-name" hidden>Ad<input id="li-name" autocomplete="name"></label>
+    <label>E-posta<input id="li-email" type="email" autocomplete="email" required></label>
+    <label>Şifre<input id="li-pass" type="password" autocomplete="current-password" minlength="8" required></label>
+    <p class="err" id="login-err" hidden></p>
+    <button type="submit" id="login-btn">Giriş yap</button>
+    <button type="button" class="ghost" id="toggle-mode" hidden>Hesap oluştur</button>
+  </form>
+</div>
+
+<div id="shell" hidden>
+<header><div class="wrap">
+  <div class="top">
+    <div><h1>Yurt dışı fırsat paneli</h1><p>Bir ülkeye tıkla: vize yolları, uyum yüzdesi, yapılacaklar ve takip ettiğin ilanlar.</p></div>
+    <nav>
+      <a href="#ulkeler" data-nav="ulkeler">Ülkeler</a>
+      <a href="#basvurular" data-nav="basvurular">Başvurular</a>
+      <a href="#profil" data-nav="profil">Profil</a>
+      <a href="#ayarlar" data-nav="ayarlar">Ayarlar</a>
+    </nav>
+  </div>
+  <div class="stats">
+    <div><b id="st-jobs">–</b><span>takipteki ilan</span></div>
+    <div><b id="st-applied">–</b><span>başvuru yapıldı</span></div>
+    <div><b id="st-active">–</b><span>süren süreç</span></div>
+    <div><b id="st-next">–</b><span id="st-next-l">en yakın son başvuru</span></div>
+  </div>
+</div></header>
+<p id="msg" class="wrap" role="alert" hidden></p>
+
+<main>
+  <section id="v-ulkeler" class="wrap view" hidden>
+    <div class="toolbar">
+      <button type="button" id="open-country">Ülke ekle</button>
+      <label class="sm">Sıralama<select id="g-sort">
+        <option value="region">Bölgeye göre</option>
+        <option value="fit">Uyuma göre</option>
+        <option value="name">Ada göre</option>
+      </select></label>
+    </div>
+    <div id="grid"></div>
+  </section>
+
+  <section id="v-ulke" class="wrap view" hidden>
+    <a href="#ulkeler" class="back">← Tüm ülkeler</a>
+    <div class="dhead">
+      <div><h2 id="c-name"></h2><p id="c-tags" class="tags"></p><p id="c-sum"></p><p id="c-note"></p><p class="sm" id="c-meta"></p><p class="sm" id="c-links"></p></div>
+      <div class="fitbox"><span class="big" id="c-fit">–</span><span>en iyi yolda uyum</span></div>
+    </div>
+    <div class="row-btns actions" id="c-actions"></div>
+    <div class="sec"><h3>Vize yolları</h3>
+      <p class="sm">Uyum: bugünkü profilinle o yolun şartlarını kabaca ne kadar karşıladığın.</p><br>
+      <div class="routes" id="c-routes"></div>
+    </div>
+    <div class="sec"><h3>Yapılacaklar</h3>
+      <ul id="c-tasks"></ul>
+      <form id="f-task" class="add"><input id="t-new" placeholder="Yeni görev ekle" aria-label="Yeni görev" maxlength="500"><button type="submit">Ekle</button></form>
+    </div>
+    <div class="sec"><h3>İlanlar ve başvurular</h3>
+      <div class="scroll"><table id="c-jobs" class="stack"></table></div>
+      <details><summary>Elle ilan ekle</summary>
+        <form id="f-job" class="jf">
+          <label>Şirket<input id="j-company" required maxlength="200"></label>
+          <label>Pozisyon<input id="j-title" required maxlength="200"></label>
+          <label>Şehir<input id="j-city" maxlength="200"></label>
+          <label>İlan linki<input id="j-url" type="url" placeholder="https://"></label>
+          <label>Son başvuru<input id="j-deadline" type="date"></label>
+          <button type="submit">İlanı ekle</button>
+        </form>
+      </details>
+    </div>
+  </section>
+
+  <section id="v-basvurular" class="wrap view" hidden>
+    <div class="sec filter">
+      <h3>Tüm ilanlar ve başvurular</h3>
+      <div class="filters">
+        <label class="sm">Ara<input id="f-q" type="search" placeholder="Şirket, pozisyon, şehir"></label>
+        <label class="sm">Ülke<select id="f-c"><option value="">Hepsi</option></select></label>
+        <label class="sm">Durum<select id="f-st"><option value="">Hepsi</option></select></label>
+      </div>
+    </div>
+    <div class="row-btns between"><p class="sm" id="a-count"></p><button type="button" class="ghost" id="csv">CSV indir</button></div>
+    <div class="scroll"><table id="a-jobs" class="stack"></table></div><br><br>
+  </section>
+
+  <section id="v-profil" class="wrap view" hidden>
+    <form id="pf" class="form">
+      <div class="box"><h3>CV</h3><p id="cv-cur">Henüz CV yüklenmedi.</p><label>CV yükle (PDF, DOC, DOCX)<input id="p-cv" type="file" accept=".pdf,.doc,.docx,application/pdf"></label></div>
+      <label>Ad<input id="p-name"></label>
+      <label>Unvan<input id="p-title"></label>
+      <label>Konum<input id="p-loc"></label>
+      <label>Doğum tarihi<input id="p-birth" type="date"></label>
+      <label class="wide">Deneyim<textarea id="p-exp"></textarea></label>
+      <label>Eğitim<textarea id="p-edu"></textarea></label>
+      <label>Diller<textarea id="p-lang"></textarea></label>
+      <label class="wide">Teknolojiler ve uzmanlık<textarea id="p-tech"></textarea></label>
+      <label>Linkler (LinkedIn, GitHub, portföy)<textarea id="p-links"></textarea></label>
+      <label>Hedefler ve kısıtlar<textarea id="p-goal"></textarea></label>
+      <label class="wide">Notlar<textarea id="p-notes"></textarea></label>
+      <div class="save"><button type="submit">Profili kaydet</button><span class="sm" id="pf-state"></span></div>
+    </form>
+  </section>
+
+  <section id="v-ayarlar" class="wrap view" hidden>
+    <div class="settings">
+      <section>
+        <h3>Claude bağlantısı (MCP)</h3>
+        <p class="sm">Bir API anahtarı oluştur. Gösterilen MCP adresini claude.ai'de özel bağlayıcı (custom connector) olarak ekle. Anahtar yalnızca bir kez gösterilir; adresi şifre gibi sakla.</p>
+        <form id="f-token" class="add"><input id="tok-name" placeholder="Anahtar adı, örn. claude" aria-label="Anahtar adı" required maxlength="60"><button type="submit">Anahtar oluştur</button></form>
+        <div id="tok-new" class="secret" hidden></div>
+        <div id="tok-list"></div>
+      </section>
+      <section>
+        <h3>Yedek</h3>
+        <p class="sm">Tüm verini JSON olarak indir ya da bir yedeği geri yükle. Aynı yedeği iki kez yüklemek ilanları ve görevleri çoğaltmaz.</p>
+        <div class="row-btns"><a class="btn" href="/api/export" download>Yedeği indir</a><label class="btn ghost">Yedek yükle<input id="imp" type="file" accept="application/json,.json" hidden></label></div>
+        <p class="sm" id="imp-state"></p>
+      </section>
+      <section>
+        <h3>Şifre</h3>
+        <form id="f-pw" class="pw">
+          <label>Mevcut şifre<input id="pw-cur" type="password" autocomplete="current-password" required></label>
+          <label>Yeni şifre<input id="pw-new" type="password" autocomplete="new-password" minlength="8" required></label>
+          <div class="row-btns"><button type="submit">Şifreyi değiştir</button><span class="sm" id="pw-state"></span></div>
+        </form>
+        <p class="sm">Şifreyi değiştirince diğer cihazlardaki oturumların kapanır.</p>
+      </section>
+      <section>
+        <h3>Hesap</h3>
+        <p class="sm" id="acct"></p>
+        <div class="row-btns"><button type="button" class="ghost" id="logout">Çıkış yap</button></div>
+      </section>
+    </div>
+  </section>
+</main>
+
+<!-- Add or remove countries on the panel -->
+<dialog id="dlg-country" aria-labelledby="dc-h">
+  <div class="dlg-head"><h3 id="dc-h">Ülke ekle</h3><button type="button" class="ghost" data-close>Kapat</button></div>
+  <p class="sm">Panelinde görmek istediğin ülkeleri seç. Kaldırdığın ülkenin ilanları ve görevleri silinmez.</p>
+  <input id="dc-q" type="search" placeholder="Ülke ara: Polonya, Schengen, Asya…" aria-label="Ülke ara" autocomplete="off">
+  <div id="dc-list" class="picker"></div>
+  <details id="dc-new"><summary>Listede yok mu? Yeni ülke ekle</summary>
+    <form id="f-country" class="jf">
+      <label>Ülke adı<input id="nc-name" required maxlength="120"></label>
+      <label>Bölge<input id="nc-region" list="regions" maxlength="60" placeholder="örn. Avrupa"></label>
+      <datalist id="regions"></datalist>
+      <button type="submit">Ülkeyi ekle</button>
+    </form>
+    <p class="sm">Bir bölge değil, tek bir ülke ekle. Vize yollarını Claude'a taratabilirsin.</p>
+  </details>
+</dialog>
+
+<!-- Edit a job -->
+<dialog id="dlg-job" aria-labelledby="dj-h">
+  <form id="f-jobedit" class="jf">
+    <div class="dlg-head wide"><h3 id="dj-h">İlanı düzenle</h3><button type="button" class="ghost" data-close>Kapat</button></div>
+    <label>Şirket<input id="je-company" required maxlength="200"></label>
+    <label>Pozisyon<input id="je-title" required maxlength="200"></label>
+    <label>Ülke<select id="je-countryId"></select></label>
+    <label>Şehir<input id="je-city" maxlength="200"></label>
+    <label>İlan linki<input id="je-url" type="url" placeholder="https://"></label>
+    <label>Maaş<input id="je-salary" maxlength="100"></label>
+    <label>Son başvuru<input id="je-deadline" type="date"></label>
+    <label>Uyum<select id="je-fit"></select></label>
+    <label>Durum<select id="je-status"></select></label>
+    <label>Başvuru tarihi<input id="je-appliedAt" type="date"></label>
+    <label class="wide">Not<textarea id="je-note" maxlength="2000"></textarea></label>
+    <p class="sm wide" id="je-meta"></p>
+    <div class="row-btns wide"><button type="submit">Kaydet</button><button type="button" class="ghost danger" id="je-del">İlanı sil</button></div>
+  </form>
+</dialog>
+</div>
+</body>
+</html>

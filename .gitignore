@@ -1,0 +1,14 @@
+node_modules/
+data/
+.env
+AGENTS.md
+*.db
+*.db-shm
+*.db-wal
+# Personal exports must never be committed
+*verim*.json
+firsat-paneli-*.json
+relocation-hub-*.json
+cloudflared
+cloudflared.tgz
+.cursor/

@@ -1,0 +1,1332 @@
+{
+  "version": 2,
+  "countries": [
+    {
+      "id": "abd",
+      "name": "Amerika Birleşik Devletleri",
+      "region": "Kuzey Amerika",
+      "tags": [],
+      "sort": 1,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "hawaii",
+      "name": "Hawaii",
+      "region": "Kuzey Amerika",
+      "tags": [
+        "ABD eyaleti"
+      ],
+      "sort": 2,
+      "summary": "Hawaii bir ABD eyaleti: vize yolları ABD kartıyla aynı. Bu kartta yalnızca Hawaii'deki ilanlar tutulur.",
+      "researchedAt": null
+    },
+    {
+      "id": "kanada",
+      "name": "Kanada",
+      "region": "Kuzey Amerika",
+      "tags": [],
+      "sort": 3,
+      "summary": "Ana yollar: işverenle çalışma izni (Global Talent Stream), eyalet adaylığı (PNP) ve Express Entry. Fransızca bilenler için ayrı kategori var.",
+      "researchedAt": 1
+    },
+    {
+      "id": "almanya",
+      "name": "Almanya",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 10,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "avusturya",
+      "name": "Avusturya",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 50,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "belcika",
+      "name": "Belçika",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 50,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "bulgaristan",
+      "name": "Bulgaristan",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 50,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "cekya",
+      "name": "Çekya",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 50,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "danimarka",
+      "name": "Danimarka",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 20,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "estonya",
+      "name": "Estonya",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 30,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "finlandiya",
+      "name": "Finlandiya",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 20,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "fransa",
+      "name": "Fransa",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 50,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "hirvatistan",
+      "name": "Hırvatistan",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 50,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "hollanda",
+      "name": "Hollanda",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 10,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "ispanya",
+      "name": "İspanya",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 30,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "isvec",
+      "name": "İsveç",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 20,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "italya",
+      "name": "İtalya",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 50,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "letonya",
+      "name": "Letonya",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 50,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "litvanya",
+      "name": "Litvanya",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 50,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "luksemburg",
+      "name": "Lüksemburg",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 50,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "macaristan",
+      "name": "Macaristan",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 50,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "malta",
+      "name": "Malta",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 50,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "polonya",
+      "name": "Polonya",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 50,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "portekiz",
+      "name": "Portekiz",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 30,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "romanya",
+      "name": "Romanya",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 50,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "slovakya",
+      "name": "Slovakya",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 50,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "slovenya",
+      "name": "Slovenya",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 50,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "yunanistan",
+      "name": "Yunanistan",
+      "region": "Avrupa",
+      "tags": [
+        "AB",
+        "Schengen"
+      ],
+      "sort": 50,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "irlanda",
+      "name": "İrlanda",
+      "region": "Avrupa",
+      "tags": [
+        "AB"
+      ],
+      "sort": 15,
+      "summary": "AB üyesi ama Schengen'de değil. İş izinlerini kendi sistemiyle veriyor (Critical Skills, General Employment).",
+      "researchedAt": null
+    },
+    {
+      "id": "isvicre",
+      "name": "İsviçre",
+      "region": "Avrupa",
+      "tags": [
+        "Schengen"
+      ],
+      "sort": 5,
+      "summary": "Schengen'de ama AB dışı vatandaşlar için ayrı ve kotalı bir sistem var.",
+      "researchedAt": null
+    },
+    {
+      "id": "norvec",
+      "name": "Norveç",
+      "region": "Avrupa",
+      "tags": [
+        "Schengen"
+      ],
+      "sort": 20,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "izlanda",
+      "name": "İzlanda",
+      "region": "Avrupa",
+      "tags": [
+        "Schengen"
+      ],
+      "sort": 20,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "lihtenstayn",
+      "name": "Lihtenştayn",
+      "region": "Avrupa",
+      "tags": [
+        "Schengen"
+      ],
+      "sort": 60,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "birlesik-krallik",
+      "name": "Birleşik Krallık",
+      "region": "Avrupa",
+      "tags": [],
+      "sort": 7,
+      "summary": "İngiltere, İskoçya, Galler ve Kuzey İrlanda.",
+      "researchedAt": null
+    },
+    {
+      "id": "sirbistan",
+      "name": "Sırbistan",
+      "region": "Avrupa",
+      "tags": [],
+      "sort": 60,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "karadag",
+      "name": "Karadağ",
+      "region": "Avrupa",
+      "tags": [],
+      "sort": 60,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "gurcistan",
+      "name": "Gürcistan",
+      "region": "Kafkasya",
+      "tags": [],
+      "sort": 60,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "bae",
+      "name": "Birleşik Arap Emirlikleri",
+      "region": "Orta Doğu",
+      "tags": [],
+      "sort": 11,
+      "summary": "Kişisel gelir vergisi yok, teknoloji pazarı büyük, Türkiye'ye yakın.",
+      "researchedAt": null
+    },
+    {
+      "id": "katar",
+      "name": "Katar",
+      "region": "Orta Doğu",
+      "tags": [],
+      "sort": 60,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "suudi-arabistan",
+      "name": "Suudi Arabistan",
+      "region": "Orta Doğu",
+      "tags": [],
+      "sort": 60,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "singapur",
+      "name": "Singapur",
+      "region": "Asya",
+      "tags": [],
+      "sort": 8,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "japonya",
+      "name": "Japonya",
+      "region": "Asya",
+      "tags": [],
+      "sort": 12,
+      "summary": "İşverenle yazılımcı vizesi yolu var, ama İngilizce iş sayısı sınırlı.",
+      "researchedAt": null
+    },
+    {
+      "id": "guney-kore",
+      "name": "Güney Kore",
+      "region": "Asya",
+      "tags": [],
+      "sort": 60,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "malezya",
+      "name": "Malezya",
+      "region": "Asya",
+      "tags": [],
+      "sort": 60,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "avustralya",
+      "name": "Avustralya",
+      "region": "Okyanusya",
+      "tags": [],
+      "sort": 10,
+      "summary": "",
+      "researchedAt": null
+    },
+    {
+      "id": "yeni-zelanda",
+      "name": "Yeni Zelanda",
+      "region": "Okyanusya",
+      "tags": [],
+      "sort": 9,
+      "summary": "",
+      "researchedAt": null
+    }
+  ],
+  "routes": [
+    {
+      "id": "abd-h1b",
+      "countryId": "abd",
+      "name": "H-1B",
+      "sub": "",
+      "kind": "İşveren sponsorlu, yıllık kura",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "abd-o1",
+      "countryId": "abd",
+      "name": "O-1",
+      "sub": "",
+      "kind": "Olağanüstü yetenek",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 2
+    },
+    {
+      "id": "abd-l1",
+      "countryId": "abd",
+      "name": "L-1",
+      "sub": "",
+      "kind": "Şirket içi transfer",
+      "description": "Yurt dışındaki işverenin ABD ofisine transfer.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 3
+    },
+    {
+      "id": "abd-niw",
+      "countryId": "abd",
+      "name": "EB-2 NIW",
+      "sub": "",
+      "kind": "Kalıcı oturum, ulusal çıkar muafiyeti",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 4
+    },
+    {
+      "id": "abd-dv",
+      "countryId": "abd",
+      "name": "Çeşitlilik vizesi (DV) çekilişi",
+      "sub": "",
+      "kind": "Kalıcı oturum, çekiliş",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 5
+    },
+    {
+      "id": "hawaii-abd",
+      "countryId": "hawaii",
+      "name": "ABD vizeleri",
+      "sub": "",
+      "kind": "ABD kartına bak",
+      "description": "Hawaii'de çalışmak için ABD'nin vize yolları geçerli.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "kanada-gts",
+      "countryId": "kanada",
+      "name": "İşverenle çalışma izni (Global Talent Stream)",
+      "sub": "",
+      "kind": "İş teklifi + LMIA",
+      "description": "Kanadalı işveren hızlı LMIA alır, sen çalışma izniyle gidersin. 1 yıl Kanada deneyimi kalıcı oturumun önünü açar.",
+      "time": "LMIA yaklaşık 2 hafta, çalışma izni çoğunlukla 2 hafta",
+      "cost": "",
+      "sources": [
+        {
+          "t": "Global Talent Stream şartları",
+          "u": "https://www.canada.ca/en/employment-social-development/services/foreign-workers/global-talent/requirements.html"
+        }
+      ],
+      "sort": 1
+    },
+    {
+      "id": "kanada-pnp",
+      "countryId": "kanada",
+      "name": "Eyalet adayığı (PNP)",
+      "sub": "",
+      "kind": "Kalıcı oturum",
+      "description": "Aday gösterilirsen Express Entry puanına 600 eklenir ve davet fiilen garantilenir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 2
+    },
+    {
+      "id": "kanada-ee",
+      "countryId": "kanada",
+      "name": "Express Entry (FSW, genel)",
+      "sub": "",
+      "kind": "Kalıcı oturum, puanlı",
+      "description": "",
+      "time": "Davetten sonra yaklaşık 6 ay",
+      "cost": "Kanıt fon CAD 15.263 (bekâr), 19.001 (iki kişi)",
+      "sources": [
+        {
+          "t": "CRS puan tablosu",
+          "u": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+        },
+        {
+          "t": "FSW seçim faktörleri",
+          "u": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/become-candidate/eligibility/federal-skilled-workers/six-selection-factors-federal-skilled-workers.html"
+        }
+      ],
+      "sort": 3
+    },
+    {
+      "id": "kanada-fr",
+      "countryId": "kanada",
+      "name": "Express Entry Fransızca kategorisi",
+      "sub": "",
+      "kind": "Kalıcı oturum, puanlı",
+      "description": "2026'da Fransızca çekilişleri 382-435 puan aralığında kesildi; NCLC 7 dört becerinin hepsinde şart.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 4
+    },
+    {
+      "id": "almanya-firsat-karti",
+      "countryId": "almanya",
+      "name": "Fırsat Kartı (Chancenkarte)",
+      "sub": "",
+      "kind": "İş arama oturumu",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "almanya-bt-uzmani",
+      "countryId": "almanya",
+      "name": "BT uzmanı vizesi (deneyimle)",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 2
+    },
+    {
+      "id": "almanya-mavi-kart",
+      "countryId": "almanya",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 3
+    },
+    {
+      "id": "avusturya-mavi-kart",
+      "countryId": "avusturya",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "belcika-mavi-kart",
+      "countryId": "belcika",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "bulgaristan-mavi-kart",
+      "countryId": "bulgaristan",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "cekya-mavi-kart",
+      "countryId": "cekya",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "danimarka-pozitif-liste",
+      "countryId": "danimarka",
+      "name": "Pay Limit / Pozitif Liste",
+      "sub": "",
+      "kind": "İş teklifiyle",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "estonya-dijital-gocebe",
+      "countryId": "estonya",
+      "name": "Dijital göçebe vizesi",
+      "sub": "",
+      "kind": "Uzaktan çalışan",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "estonya-mavi-kart",
+      "countryId": "estonya",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 2
+    },
+    {
+      "id": "finlandiya-uzman",
+      "countryId": "finlandiya",
+      "name": "Uzman izni",
+      "sub": "",
+      "kind": "İş teklifiyle",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "finlandiya-mavi-kart",
+      "countryId": "finlandiya",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 2
+    },
+    {
+      "id": "fransa-mavi-kart",
+      "countryId": "fransa",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "hirvatistan-mavi-kart",
+      "countryId": "hirvatistan",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "hollanda-ankara",
+      "countryId": "hollanda",
+      "name": "Ankara Anlaşması ile serbest çalışma",
+      "sub": "",
+      "kind": "Serbest çalışan oturumu",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "hollanda-hsm",
+      "countryId": "hollanda",
+      "name": "Yüksek nitelikli göçmen (HSM)",
+      "sub": "",
+      "kind": "İşveren sponsorlu",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 2
+    },
+    {
+      "id": "hollanda-mavi-kart",
+      "countryId": "hollanda",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 3
+    },
+    {
+      "id": "ispanya-dijital-gocebe",
+      "countryId": "ispanya",
+      "name": "Dijital göçebe vizesi",
+      "sub": "",
+      "kind": "Uzaktan çalışan",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "ispanya-mavi-kart",
+      "countryId": "ispanya",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 2
+    },
+    {
+      "id": "isvec-calisma-izni",
+      "countryId": "isvec",
+      "name": "Çalışma izni",
+      "sub": "",
+      "kind": "İş teklifiyle",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "isvec-mavi-kart",
+      "countryId": "isvec",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 2
+    },
+    {
+      "id": "italya-mavi-kart",
+      "countryId": "italya",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "letonya-mavi-kart",
+      "countryId": "letonya",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "litvanya-mavi-kart",
+      "countryId": "litvanya",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "luksemburg-mavi-kart",
+      "countryId": "luksemburg",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "macaristan-mavi-kart",
+      "countryId": "macaristan",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "malta-mavi-kart",
+      "countryId": "malta",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "polonya-mavi-kart",
+      "countryId": "polonya",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "portekiz-dijital-gocebe",
+      "countryId": "portekiz",
+      "name": "Dijital göçebe vizesi",
+      "sub": "",
+      "kind": "Uzaktan çalışan",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "portekiz-mavi-kart",
+      "countryId": "portekiz",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 2
+    },
+    {
+      "id": "romanya-mavi-kart",
+      "countryId": "romanya",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "slovakya-mavi-kart",
+      "countryId": "slovakya",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "slovenya-mavi-kart",
+      "countryId": "slovenya",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "yunanistan-mavi-kart",
+      "countryId": "yunanistan",
+      "name": "AB Mavi Kart",
+      "sub": "",
+      "kind": "İşveren teklifiyle",
+      "description": "Yüksek nitelikli işler için AB oturum ve çalışma izni. Maaş eşiği ve şartlar ülkeye göre değişir.",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "irlanda-csep",
+      "countryId": "irlanda",
+      "name": "Critical Skills Employment Permit",
+      "sub": "",
+      "kind": "İş teklifiyle",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "irlanda-gep",
+      "countryId": "irlanda",
+      "name": "General Employment Permit",
+      "sub": "",
+      "kind": "İş teklifiyle",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 2
+    },
+    {
+      "id": "isvicre-permit",
+      "countryId": "isvicre",
+      "name": "İş teklifiyle çalışma izni",
+      "sub": "",
+      "kind": "AB dışı kota",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "norvec-uzman",
+      "countryId": "norvec",
+      "name": "Uzman işçi izni",
+      "sub": "",
+      "kind": "İş teklifiyle",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "uk-skilled",
+      "countryId": "birlesik-krallik",
+      "name": "Skilled Worker",
+      "sub": "",
+      "kind": "İşveren sponsorlu",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "uk-talent",
+      "countryId": "birlesik-krallik",
+      "name": "Global Talent",
+      "sub": "",
+      "kind": "Yetenek onayı",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 2
+    },
+    {
+      "id": "bae-work",
+      "countryId": "bae",
+      "name": "İşverenle çalışma vizesi",
+      "sub": "",
+      "kind": "İşveren sponsorlu",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "bae-green",
+      "countryId": "bae",
+      "name": "Yeşil vize",
+      "sub": "",
+      "kind": "Serbest çalışan",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 2
+    },
+    {
+      "id": "bae-remote",
+      "countryId": "bae",
+      "name": "Uzaktan çalışma vizesi",
+      "sub": "",
+      "kind": "Uzaktan çalışan",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 3
+    },
+    {
+      "id": "sg-ep",
+      "countryId": "singapur",
+      "name": "Employment Pass",
+      "sub": "",
+      "kind": "İşveren sponsorlu, puanlı (COMPASS)",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "sg-one",
+      "countryId": "singapur",
+      "name": "ONE Pass",
+      "sub": "",
+      "kind": "Yüksek gelir / yetenek",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 2
+    },
+    {
+      "id": "jp-eng",
+      "countryId": "japonya",
+      "name": "Mühendis vizesi (Engineer/Specialist in Humanities)",
+      "sub": "",
+      "kind": "İşveren sponsorlu",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "jp-hsp",
+      "countryId": "japonya",
+      "name": "Yüksek nitelikli profesyonel (HSP)",
+      "sub": "",
+      "kind": "Puanlı",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 2
+    },
+    {
+      "id": "au-sid",
+      "countryId": "avustralya",
+      "name": "Skills in Demand (482)",
+      "sub": "",
+      "kind": "İşveren sponsorlu",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "au-189",
+      "countryId": "avustralya",
+      "name": "Skilled Independent (189)",
+      "sub": "",
+      "kind": "Kalıcı oturum, puanlı",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 2
+    },
+    {
+      "id": "au-462",
+      "countryId": "avustralya",
+      "name": "Work and Holiday (462)",
+      "sub": "",
+      "kind": "Çalışma tatili, kotalı",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 3
+    },
+    {
+      "id": "nz-aewv",
+      "countryId": "yeni-zelanda",
+      "name": "Accredited Employer Work Visa",
+      "sub": "",
+      "kind": "İşveren sponsorlu",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 1
+    },
+    {
+      "id": "nz-smc",
+      "countryId": "yeni-zelanda",
+      "name": "Skilled Migrant Category",
+      "sub": "",
+      "kind": "Kalıcı oturum",
+      "description": "",
+      "time": "",
+      "cost": "",
+      "sources": [],
+      "sort": 2
+    }
+  ],
+  "legacy": {
+    "_comment": "Ids from older catalogue versions. routes: old route id -> new id. countries: old country id -> the countries that replace it (an id that lists itself is kept). previous: older seed values, replaced by the new ones only where nobody has edited them.",
+    "routes": {
+      "schengen-nl-ankara": "hollanda-ankara",
+      "schengen-nl-hsm": "hollanda-hsm",
+      "schengen-de-chance": "almanya-firsat-karti",
+      "schengen-de-it": "almanya-bt-uzmani",
+      "schengen-bluecard": "almanya-mavi-kart",
+      "schengen-pt-dn": "portekiz-dijital-gocebe",
+      "schengen-es-dn": "ispanya-dijital-gocebe",
+      "schengen-ee-dn": "estonya-dijital-gocebe",
+      "kuzey-se": "isvec-calisma-izni",
+      "kuzey-dk": "danimarka-pozitif-liste",
+      "kuzey-fi": "finlandiya-uzman",
+      "kuzey-no": "norvec-uzman",
+      "ie-csep": "irlanda-csep",
+      "ie-gep": "irlanda-gep"
+    },
+    "countries": {
+      "schengen": [
+        "almanya",
+        "hollanda",
+        "ispanya",
+        "portekiz",
+        "estonya"
+      ],
+      "kuzey-avrupa": [
+        "isvec",
+        "danimarka",
+        "finlandiya",
+        "norvec",
+        "izlanda"
+      ],
+      "birlesik-krallik": [
+        "birlesik-krallik",
+        "irlanda"
+      ]
+    },
+    "previous": {
+      "abd": {
+        "summary": "Vize yolları henüz taranmadı."
+      },
+      "isvicre": {
+        "summary": "Schengen'de ama AB dışı vatandaşlar için ayrı ve kotalı bir sistem var. Henüz taranmadı."
+      },
+      "birlesik-krallik": {
+        "name": "Birleşik Krallık ve İrlanda",
+        "summary": "İngiltere, İskoçya, Galler, Kuzey İrlanda ve İrlanda Cumhuriyeti. İrlanda'nın sistemi ayrı. Henüz taranmadı."
+      },
+      "bae": {
+        "summary": "Önerilen ek: kişisel gelir vergisi yok, teknoloji pazarı büyük, Türkiye'ye yakın. Henüz taranmadı."
+      },
+      "singapur": {
+        "summary": "Henüz taranmadı."
+      },
+      "japonya": {
+        "summary": "Önerilen ek: işverenle yazılımcı vizesi yolu var, ama İngilizce iş sayısı sınırlı. Henüz taranmadı."
+      },
+      "avustralya": {
+        "summary": "Henüz taranmadı."
+      },
+      "yeni-zelanda": {
+        "summary": "Henüz taranmadı."
+      }
+    }
+  }
+}
